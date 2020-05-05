@@ -21,6 +21,7 @@ PaperJs
 * drawing shapes
 * creating animations
 * [PaperJs](http://paperjs.org/)
+
 Begin project using PaperJs
 
 ## Week 5 (July 20)
