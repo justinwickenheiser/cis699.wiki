@@ -25,13 +25,18 @@ PaperJs
 Begin project using PaperJs
 
 ## Week 5 (July 20)
-Continue working on project
-* focus on creating the graphics
+Continue PaperJs
+* Groups & Layers
+* Building a Field
+* Moving to Helper Functions
 
 ## Week 6 (July 27)
-Finalize project - submit no later than August 3, 2020
-* focus on animating the graphics
+Continue PaperJs
+* Printing
+* Update Helper Functions to use Paper Point Objects
+* Following the Leader
+* Selecting with Drawing
 
 
 ## Project
-Create a piece of software that allows a person to draw graphics and then animate those graphics to move into shapes based on mathematical functions or in relation to a reference points.
+Create a Library of helper functions that will make life easier for the CIS 693.
